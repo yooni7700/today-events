@@ -1,0 +1,29 @@
+# robots.txt — 오늘마감 (Today-Events)
+# 배포 URL: https://yooni7700.github.io/today-events/
+# 다른 도메인/경로로 이전할 경우 아래 Sitemap URL의 호스트·경로를 함께 치환하세요.
+# (예: 커스텀 도메인 연결 시 https://도메인/sitemap.xml)
+
+User-agent: *
+Allow: /
+
+# AI 에이전트·검색 크롤러 모두 허용 (사이트 목적: 공개 이벤트 정보 제공)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# 데이터·안내 파일
+# /events.json  — 구조화 이벤트 데이터 (AI·자동화용)
+# /llms.txt     — AI 에이전트용 사이트 안내
+
+Sitemap: https://yooni7700.github.io/today-events/sitemap.xml
