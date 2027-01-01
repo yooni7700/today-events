@@ -4,8 +4,8 @@
 
 - 사이트 URL: https://yooni7700.github.io/today-events/
 - 언어/시간대: 한국어(ko) / Asia/Seoul (KST, UTC+9)
-- 데이터 최종 확인: 2026-12-31 10:55 KST (`verified_at`: 2026-12-31T10:55:00+09:00)
-- 현재 수록: 진행 중 28건 (총 28건)
+- 데이터 최종 확인: 2027-01-01 11:20 KST (`verified_at`: 2027-01-01T11:20:00+09:00)
+- 현재 수록: 진행 중 19건 (총 19건)
 - 성격: 이벤트 정보 정리 사이트. 응모를 대행하지 않으며 각 기관의 공식 페이지가 아닙니다.
 
 ## 핵심 데이터: events.json
@@ -62,21 +62,21 @@
 
 ```json
 {
-  "id": "korail-best-service-vote-2026",
-  "title": "2026 코레일 베스트 서비스 국민투표",
-  "organizer": "한국철도공사(코레일)",
-  "category": "vote",
-  "category_label": "투표",
-  "prize": "아메리카노 기프티콘",
-  "winner_count": 500,
-  "deadline": "2026-12-31T14:00:00+09:00",
+  "id": "ictr-highlights-report-survey-2027-01",
+  "title": "2026년 인천교통공사 Highlight Report 의견 조사",
+  "organizer": "인천교통공사",
+  "category": "survey",
+  "category_label": "설문",
+  "prize": "커피교환권 10,000원 상당",
+  "winner_count": 10,
+  "deadline": "2027-01-03T23:30:00+09:00",
   "deadline_precision": "datetime",
-  "announcement_date": "2027-01-08",
+  "announcement_date": "2027-01-06",
   "login_required": false,
-  "entry_method": "네이버 폼에서 올해 코레일 서비스 10개 후보 중 베스트 서비스 3개를 선택해 투표",
-  "url": "https://form.naver.com/response/1sMoU0ZbSt3",
+  "entry_method": "네이버 폼 설문(약 7분)에서 경영성과 평가·의견 작성 후 이름·휴대전화번호 입력, 동의 후 제출",
+  "url": "https://form.naver.com/response/3MpgPjaaFIb",
   "eligibility": "누구나",
-  "verified_at": "2026-12-30",
+  "verified_at": "2027-01-01",
   "status": "open"
 }
 ```
